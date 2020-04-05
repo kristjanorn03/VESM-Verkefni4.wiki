@@ -14,3 +14,5 @@
     * 8 stendur fyrir addressið hjá Slave.
   * Hvað þýðir að það er engin tala í Master kóðanum?
     * þýðir að I2C samskipti hefjast.
+## 4
+[MPU6050 virkni](https://www.youtube.com/watch?v=dGN2w2XSGHs)
